@@ -161,12 +161,45 @@ Distancia 0.5 m
 ```bash
 python3 f1tenthProy4.py
 ```
+
+<p align="center">
+  <img width="900" alt="rrt_0 50m" src="https://github.com/user-attachments/assets/4db04fc4-cbb1-4f75-8319-a8e4fb9289ae" />
+</p>
+<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+
 Distancia 1.0 m
 ```bash
 python3 f1tenthProy5.py
 ```
 
+<p align="center">
+  <img width="900" alt="rrt_1 00m" src="https://github.com/user-attachments/assets/989e81ec-3754-421e-b29b-f9d97d9604ef" />
+</p>
+<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
 
+## Generacion de curvas de RRT (distancia de muestreo 0.5m y 1.0m).
+
+Finalmente se aplica el mismo algoritmo usado en theta* para el suavizado de la trayectoria en RRT, en este caso se ha dejado dos archivos ya listos.
+
+Suavizado de  0.5 m
+
+```bash
+python3 Proy3suavizado.py
+```
+<p align="center">
+  <img width="900" alt="suavizado3" src="https://github.com/user-attachments/assets/88828ac2-3c17-423d-b895-2cdb003e9e4b" />
+</p>
+<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+
+Suavizado de 1.0 m
+
+```bash
+python3 Proy4suavizado.py
+```
+<p align="center">
+  <img width="900" alt="suavizado4" src="https://github.com/user-attachments/assets/ed0f9db1-4acf-4a0f-8703-08c63ca9094d" />
+</p>
+<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
 
 Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
 
