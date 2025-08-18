@@ -110,9 +110,34 @@ Cualquiera de los dos codigos ejecutados genera dos archivos csv.
 - El segundo archivo se llama `thetastar_resampled_0.50m.csv` o `thetastar_resampled_1.00m.csv` dependiendo de cual se ejecuto. Este archivo contiene los waypoints a la distancia asignada.
 (NOTA: Por naturaleza del algoritmo de planificacion theta* no se puede hacer un waypoints de distancia fija, ya que este siempre busca la distancia mas lejana por lo tanto los puntos guardados no son constantes y por ende se utilizo otras funciones que agregan los puntos de muestreo extras a la planificacion original de `thetastar_path_real.csv`).
 
+## Generacion de curvas de  tetha* (distancia de muestreo 0.5m y 1.0m).
+
+Una vez obtenido los dos archivos de los waypoints, se busca como objetivo suavizar la trayectoria obtenida mediante algoritmos de generacion de curvas. 
+En nuestro caso lo realizaremos con el metodo BSpline. Para ver el resultado del suavizado tanto de la distancia de 0.5 a 1 metro de waypoints vamos a ejecutar los siguientes archivos de python.
+
+-suavizado de 0.5m
+```bash
+python3 Proy1suavizado.py
+```
+<p align="center">
+<img width="2418" height="1209" alt="suavizado1" src="https://github.com/user-attachments/assets/32199ddc-25a1-4def-a581-3364b011f952" />
+</p>
+<p align="center"><b>Figura 2:</b> Suavizado de Tetha* con 1.0 m de waypoints </p>
+
+
+-suavizado de 1.0m
+```bash
+python3 Proy2suavizado.py
+```
+<p align="center">
+  <img width="2418" height="1209" alt="suavizado2" src="https://github.com/user-attachments/assets/95ba87ec-58b4-4532-a796-615ab4d6b4f8" />
+</p>
+<p align="center"><b>Figura 2:</b>Suavizado de Tetha* con 1.0 m de waypoints </p>
+
 Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
 
 ```bash
+
 x,y
 -1.73,2.12
 -1.67,2.06
