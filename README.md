@@ -134,6 +134,10 @@ python3 Proy2suavizado.py
 </p>
 <p align="center"><b>Figura 2:</b>Suavizado de Tetha* con 1.0 m de waypoints </p>
 
+estos dos arcvhivos leen los puntos anteriormente guardados en un archivo CSV, luego elimina los que sobran para simplificar la trayectoria. Después, aplica un suavizado con curvas B-Spline para que la ruta sea más continua y sin quiebres bruscos. Finalmente, agrega un ajuste suave que evita que la nueva ruta se desvíe demasiado de la original, y guarda el resultado en otro archivo CSV junto con una gráfica comparativa.
+
+
+
 Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
 
 ```bash
