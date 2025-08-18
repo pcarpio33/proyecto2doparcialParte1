@@ -201,3 +201,7 @@ python3 Proy4suavizado.py
 </p>
 <p align="center"><b>Figura 10:</b>lanificación de RRT con suavizado 1.0</p>
 
+## Video evidencia
+
+https://www.youtube.com/watch?v=HIKelG4qCYQ
+
