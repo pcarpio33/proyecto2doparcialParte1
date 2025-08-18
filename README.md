@@ -211,5 +211,19 @@ python3 Proy4suavizado.py
 
 ## Video evidencia
 
+### GENERAL
+
 https://www.youtube.com/watch?v=HIKelG4qCYQ
+
+### PARTE A
+-La trayectoria siendo generada con el planificador asignado con waypoints a una distancia de 0.5 metros: https://youtu.be/lzEqgRAyLKY
+-La trayectoria siendo generada con el planificador asignado con waypoints a una distancia de 1 metro: https://youtu.be/aPvT4GB0h1c
+-La trayectoria siendo generada con el planificador RRT con waypoints a una distancia de 0.5 metros: https://youtu.be/XHn1rGZkDaY
+-La trayectoria siendo generada con el planificador RRT con waypoints a una distancia de 1 metro: https://youtu.be/E_gj61FAoyU
+
+### PARTE B
+-El suavizado de la trayectoria generada con el planificador asignado con waypoints a una distancia de 0.5 metros: https://youtu.be/320JPhvbY9M
+-El suavizado de la trayectoria generada con el planificador asignado con waypoints a una distancia de 1 metro: https://youtu.be/WESMoFW7OTM
+-El suavizado de la trayectoria generada con RRT con waypoints a una distancia de 0.5 metros: https://youtu.be/wPto6L3OxEU
+-El suavizado de la trayectoria generada con RRT con waypoints a una distancia de 1 metro: https://youtu.be/Sqy0W6pDZnw
 
