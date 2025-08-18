@@ -201,12 +201,3 @@ python3 Proy4suavizado.py
 </p>
 <p align="center"><b>Figura 2:</b>lanificación de RRT</p>
 
-Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
-
-```bash
-
-x,y
--1.73,2.12
--1.67,2.06
-...
-```
