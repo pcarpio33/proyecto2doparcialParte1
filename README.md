@@ -92,17 +92,23 @@ Donde ejecutamos el archivo `f1tenthProy1`. Este archivo contiene el algoritmo d
 Al cerrar la grafica obtenemos como resultado los waypoints con una distancia de 0.5m.
 <p align="center">
   <img width="908" alt="prueba1_1" src="https://github.com/user-attachments/assets/ffa3025b-f175-4c81-aaa4-b08448351fc2" />
-<p align="center"><b>Figura 2:</b> Tetha* con 0.5m de waypoints </p>
+</p>
+<p align="center"><b>Figura 2:</b> Tetha* con 0.5 m de waypoints </p>
 
 Para ver el resultado si cambiamos los waypoints a una distancia de 1m, ejecutamos el siguiente comando con un archivo python ya preparado.
 ```bash
 python3 f1tenthProy2.py
 ```
-Donde es el mismo archivo con la variable `TARGET_D` a 1.0
+Donde es el mismo archivo con la variable `TARGET_D` a 1.0.
+<p align="center">
+<img width="908"  alt="prueba2" src="https://github.com/user-attachments/assets/8c569a67-39f2-4289-9d5a-fb17e5232e5f" />
+</p>
+<p align="center"><b>Figura 2:</b> Tetha* con 1.0 m de waypoints </p>
 
-
-
-
+Cualquiera de los dos codigos ejecutados genera dos archivos csv.
+- El primer archivo se llama `thetastar_path_real.csv` donde se guardan los waypoints netos del algoritmo de planificacion tetha*
+- El segundo archivo se llama `thetastar_resampled_0.50m.csv` o `thetastar_resampled_1.00m.csv` dependiendo de cual se ejecuto. Este archivo contiene los waypoints a la distancia asignada.
+(NOTA: Por naturaleza del algoritmo de planificacion theta* no se puede hacer un waypoints de distancia fija, ya que este siempre busca la distancia mas lejana por lo tanto los puntos guardados no son constantes y por ende se utilizo otras funciones que agregan los puntos de muestreo extras a la planificacion original de `thetastar_path_real.csv`).
 
 Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
 
