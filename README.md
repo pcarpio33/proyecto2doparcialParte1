@@ -84,8 +84,21 @@ python3 f1tenthProy1.py
 ```
 Donde ejecutamos el archivo `f1tenthProy1`. Este archivo contiene el algoritmo de planificacion theta*, en el cual se ingresan las variables como el punto de inicio y la meta del mapa en coordenadas, tambien posee varias funciones para el acondicionamiento del planificador. De este archivo podemos obtener como resultado la mejor ruta dada por el algoritmo y asignar la distancia entre waypoints por medio de la variable `TARGET_D` que en este caso es de 0.5. Ademnas con la variable `downsample_factor` se cambia la escala del mapa original para aumentar los bordes de la pista a cambio de una menor resolucion.
 
+<p align="center">
+  <img width="908"  alt="prueba1" src="https://github.com/user-attachments/assets/ed97976b-ca0c-4deb-8565-163f7a974827" />
+</p>
+<p align="center"><b>Figura 2:</b> planificación de Tetha*</p>
 
+Al cerrar la grafica obtenemos como resultado los waypoints con una distancia de 0.5m.
+<p align="center">
+  <img width="908" alt="prueba1_1" src="https://github.com/user-attachments/assets/ffa3025b-f175-4c81-aaa4-b08448351fc2" />
+<p align="center"><b>Figura 2:</b> Tetha* con 0.5m de waypoints </p>
 
+Para ver el resultado si cambiamos los waypoints a una distancia de 1m, ejecutamos el siguiente comando con un archivo python ya preparado.
+```bash
+python3 f1tenthProy2.py
+```
+Donde es el mismo archivo con la variable `TARGET_D` a 1.0
 
 
 
