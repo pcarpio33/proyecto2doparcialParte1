@@ -103,7 +103,7 @@ Donde es el mismo archivo con la variable `TARGET_D` a 1.0.
 <p align="center">
 <img width="908"  alt="prueba2" src="https://github.com/user-attachments/assets/8c569a67-39f2-4289-9d5a-fb17e5232e5f" />
 </p>
-<p align="center"><b>Figura 2:</b> Tetha* con 1.0 m de waypoints </p>
+<p align="center"><b>Figura 3:</b> Tetha* con 1.0 m de waypoints </p>
 
 Cualquiera de los dos codigos ejecutados genera dos archivos csv.
 - El primer archivo se llama `thetastar_path_real.csv` donde se guardan los waypoints netos del algoritmo de planificacion tetha*
@@ -122,7 +122,7 @@ python3 Proy1suavizado.py
 <p align="center">
 <img width="2418" height="1209" alt="suavizado1" src="https://github.com/user-attachments/assets/32199ddc-25a1-4def-a581-3364b011f952" />
 </p>
-<p align="center"><b>Figura 2:</b> Suavizado de Tetha* con 1.0 m de waypoints </p>
+<p align="center"><b>Figura 4:</b> Suavizado de Tetha* con 1.0 m de waypoints </p>
 
 
 -suavizado de 1.0m
@@ -132,7 +132,7 @@ python3 Proy2suavizado.py
 <p align="center">
   <img width="2418" height="1209" alt="suavizado2" src="https://github.com/user-attachments/assets/95ba87ec-58b4-4532-a796-615ab4d6b4f8" />
 </p>
-<p align="center"><b>Figura 2:</b>Suavizado de Tetha* con 1.0 m de waypoints </p>
+<p align="center"><b>Figura 5:</b>Suavizado de Tetha* con 1.0 m de waypoints </p>
 
 estos dos arcvhivos leen los puntos anteriormente guardados en un archivo CSV, luego elimina los que sobran para simplificar la trayectoria. Después, aplica un suavizado con curvas B-Spline para que la ruta sea más continua y sin quiebres bruscos. Finalmente, agrega un ajuste suave que evita que la nueva ruta se desvíe demasiado de la original, y guarda el resultado en otro archivo CSV junto con una gráfica comparativa.
 
@@ -153,7 +153,7 @@ python3 f1tenthProy3grafico.py
 <p align="center">
   <img width="908"  alt="planningrrt" src="https://github.com/user-attachments/assets/f7ed6ffd-9126-424f-87f3-5e433b472aa5" />
 </p>
-<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+<p align="center"><b>Figura 6:</b>lanificación de RRT</p>
 
 Para realizar la planificacion con 0.5 y 1 metro de distancia se realizo dos archivos python que leeran el archivo csv generado por el planificador neto, estos generaran los waypoints correspondientes.
 
@@ -165,7 +165,7 @@ python3 f1tenthProy4.py
 <p align="center">
   <img width="900" alt="rrt_0 50m" src="https://github.com/user-attachments/assets/4db04fc4-cbb1-4f75-8319-a8e4fb9289ae" />
 </p>
-<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+<p align="center"><b>Figura 7:</b>lanificación de RRT con distancia de 0.5 m</p>
 
 Distancia 1.0 m
 ```bash
@@ -175,7 +175,7 @@ python3 f1tenthProy5.py
 <p align="center">
   <img width="900" alt="rrt_1 00m" src="https://github.com/user-attachments/assets/989e81ec-3754-421e-b29b-f9d97d9604ef" />
 </p>
-<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+<p align="center"><b>Figura 8:</b>lanificación de RRT con distancia de 1.0 m</p>
 
 ## Generacion de curvas de RRT (distancia de muestreo 0.5m y 1.0m).
 
@@ -189,7 +189,7 @@ python3 Proy3suavizado.py
 <p align="center">
   <img width="900" alt="suavizado3" src="https://github.com/user-attachments/assets/88828ac2-3c17-423d-b895-2cdb003e9e4b" />
 </p>
-<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+<p align="center"><b>Figura 9:</b>lanificación de RRT con suavizado 0.5</p>
 
 Suavizado de 1.0 m
 
@@ -199,5 +199,5 @@ python3 Proy4suavizado.py
 <p align="center">
   <img width="900" alt="suavizado4" src="https://github.com/user-attachments/assets/ed0f9db1-4acf-4a0f-8703-08c63ca9094d" />
 </p>
-<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+<p align="center"><b>Figura 10:</b>lanificación de RRT con suavizado 1.0</p>
 
