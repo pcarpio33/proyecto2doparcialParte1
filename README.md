@@ -136,6 +136,36 @@ python3 Proy2suavizado.py
 
 estos dos arcvhivos leen los puntos anteriormente guardados en un archivo CSV, luego elimina los que sobran para simplificar la trayectoria. Después, aplica un suavizado con curvas B-Spline para que la ruta sea más continua y sin quiebres bruscos. Finalmente, agrega un ajuste suave que evita que la nueva ruta se desvíe demasiado de la original, y guarda el resultado en otro archivo CSV junto con una gráfica comparativa.
 
+## Prueba del planificador RRT (distancia de muestreo 0.5m y 1.0m)
+
+Para realizar esta prueba debemos ejecutar la siguiente linea: 
+
+Sin grafico
+```bash
+python3 f1tenthProy3.py
+```
+Con grafico
+```bash
+python3 f1tenthProy3grafico.py
+```
+
+(NOTA: Se realizaron dos archivos los cuales se obtienen la planificacion del RRT, la diferencia radica en que uno abre la grafica resultante de la simulacion mientras que la otra se obtienen los resultados del CSV directamente, esto se hizo porque realizar este metodo es muy pesado tomando alrededor de 6 a 10 minutos de ejecucion)
+<p align="center">
+  <img width="908"  alt="planningrrt" src="https://github.com/user-attachments/assets/f7ed6ffd-9126-424f-87f3-5e433b472aa5" />
+</p>
+<p align="center"><b>Figura 2:</b>lanificación de RRT</p>
+
+Para realizar la planificacion con 0.5 y 1 metro de distancia se realizo dos archivos python que leeran el archivo csv generado por el planificador neto, estos generaran los waypoints correspondientes.
+
+Distancia 0.5 m
+```bash
+python3 f1tenthProy4.py
+```
+Distancia 1.0 m
+```bash
+python3 f1tenthProy5.py
+```
+
 
 
 Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
