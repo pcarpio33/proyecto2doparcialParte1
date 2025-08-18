@@ -145,7 +145,7 @@ if __name__ == "__main__":
     MIN_KEEP_DIST    = 0.05
 
     # === B-Spline (pegado) ===
-    STEP        = 0.001
+    STEP        = 0.01
     DEGREE_K    = 2                 # k=2 se pega más que k=3
     PARAM_MODE  = "centripetal"
     SPLINE_MODE = "interpolation"   # prueba 'approximation' si quieres más suavidad
