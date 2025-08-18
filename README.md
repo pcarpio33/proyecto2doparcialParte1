@@ -82,7 +82,8 @@ Para realizar esta prueba debemos ejecutar la siguiente linea:
 ```bash
 python3 f1tenthProy1.py
 ```
-Donde ejecutamos el archivo `f1tenthProy1`. Este archivo contiene el algoritmo de planificacion theta*, en el cual se ingresan las variables como el punto de inicio y la meta del mapa en coordenadas, tambien posee varias funciones para el acondicionamiento del planificador. De este archivo podemos obtener como resultado la mejor ruta dada por el algoritmo y asignar la distancia entre waypoints por medio de la variable `TARGET_D` que en este caso es de 0.5. Ademnas con la variable downsample_factor 
+Donde ejecutamos el archivo `f1tenthProy1`. Este archivo contiene el algoritmo de planificacion theta*, en el cual se ingresan las variables como el punto de inicio y la meta del mapa en coordenadas, tambien posee varias funciones para el acondicionamiento del planificador. De este archivo podemos obtener como resultado la mejor ruta dada por el algoritmo y asignar la distancia entre waypoints por medio de la variable `TARGET_D` que en este caso es de 0.5. Ademnas con la variable `downsample_factor` se cambia la escala del mapa original para aumentar los bordes de la pista a cambio de una menor resolucion.
+
 
 
 
