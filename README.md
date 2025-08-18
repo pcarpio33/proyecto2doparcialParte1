@@ -201,6 +201,14 @@ python3 Proy4suavizado.py
 </p>
 <p align="center"><b>Figura 10:</b>lanificación de RRT con suavizado 1.0</p>
 
+## Conclusiones y recomendaciones
+
+* Se puede evidenciar tanto por fiabilidad y por practicidad que la planificacion de trayectoria con Tetha* es mucho mejor que el metodo de RRT. Si bien es cierto que los dos algoritmos cumplen su objetivo de llegar a una meta, el consumo de recursos del RRT es demasiado alto e inclusive muy lento llegando a demorar en su convergencia mas de 5 minutos, mientras que el metodo Tetha* es mas rapido de acuerdo a su naturaleza que siempre busca asignar el waypoint mas alejado. Ademas consideranto que el RRT hace varias rammificaciones de una linea principal, ocaciona que aveces considere puntos muy cercanos a las barreras y eso dificulta enormemente el suavizado como se pueden observar en las imagenes.
+
+* Como recomendacion para mejorar el suavizado en las zonas del RRT se deberia cambiar los pasos realizados por el metodo de genracion de curvas, este esta dispuesto con un valor de 0.01 pero al cambiarle tambien afecta en su suavizado.
+
+* En caso de querer probar otro mapa debera realizarse su modificacion tanto del archivo png como el yaml para poder colocar una barrera que marque el inicio y el fin de la pista, generalmente se usa la aplicacion GIMP. Mientras que para conocer los puntos finales se tendra que hacer un proceso de odometria con su simulacion en Rviz con f1tenth, en caso de no poder hacerlo, se podria experimentar con pequenas variaciones de desplazamiento entre el punto de partida.
+
 ## Video evidencia
 
 https://www.youtube.com/watch?v=HIKelG4qCYQ
