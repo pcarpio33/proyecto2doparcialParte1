@@ -34,10 +34,11 @@ Para la realizacion de prueba `YAML + PNG`, realizar la binarización, aplicar r
 
 - Clonacion del repositorio
 - archivo de pista ( .png y .yaml) para su evaluacion.
+- directorio de workspace
 
 ---
 
-## Instalación en entorno virtual (Linux)
+## Preparacion del entorno de trabajo
 
 ### 1. Instalar librería para crear entornos virtuales (si no está instalada)
 
@@ -52,7 +53,7 @@ sudo apt install python3-venv
 git clone https://github.com/widegonz/Global_Planner.git
 cd Global_Planner
 ```
-
+(nota: El repositorio debe clonarse en la carpeta a trabajar)
 ### 3. Crear el entorno virtual y activarlo
 
 ```bash
@@ -67,16 +68,28 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 5. Ejecutar el planificador
+### 5. moverse a la carpeta de trabajo
 
 ```bash
 cd f1tenth
-python3 f1tenth_map.py
 ```
+(nota: Los archivos de pista deben ir en esta carpeta)
 
-Es importante que dentro de la carpeta se encuentre el archivo `.png` y `.yaml` para poder realizar correctamente el calculo del camino.
+## Prueba del planificador tetha* (distancia de muestreo 0.5m y 1.0m)
 
-## Resultados
+Para realizar esta prueba debemos ejecutar la siguiente linea: 
+
+```bash
+python3 f1tenthProy1.py
+```
+Donde ejecutamos el archivo `f1tenthProy1`. Este archivo contiene el algoritmo de planificacion theta*, en el cual se ingresan las variables como el punto de inicio y la meta del mapa en coordenadas, tambien posee varias funciones para el acondicionamiento del planificador. De este archivo podemos obtener como resultado la mejor ruta dada por el algoritmo y asignar la distancia entre waypoints por medio de la variable `TARGET_D` que en este caso es de 0.5. Ademnas con la variable downsample_factor 
+
+
+
+
+
+
+
 Se genera un archivo astar_path_real.csv con el camino óptimo en coordenadas del mundo real:
 
 ```bash
