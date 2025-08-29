@@ -50,7 +50,7 @@ sudo apt install python3-venv
 ### 2. Clonar el repositorio
 
 ```bash
-git clone https://github.com/widegonz/Global_Planner.git
+git clone https://github.com/pcarpio33/proyecto2doparcialParte1.git
 cd Global_Planner
 ```
 (nota: El repositorio debe clonarse en la carpeta a trabajar)
